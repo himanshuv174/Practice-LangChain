@@ -1,8 +1,17 @@
-from langchain_openai import ChatOpenAI
+# This code creates a LangChain pipeline using a local Llama 3.2 model (via Ollama) 
+# that generates a joke about "AI" and then passes it into a parallel step. 
+# Using `RunnablePassthrough` and `RunnableLambda`, it preserves the original joke 
+# while simultaneously running a custom `word_count` Python function on it, 
+# then formats and prints both results together.
+
+
+#from langchain_openai import ChatOpenAI
+from langchain_ollama import ChatOllama
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from dotenv import load_dotenv
-from langchain.schema.runnable import RunnableSequence, RunnableLambda, RunnablePassthrough, RunnableParallel
+#from langchain.schema.runnable import RunnableSequence, RunnableLambda, RunnablePassthrough, RunnableParallel
+from langchain_core.runnables import RunnableSequence, RunnableLambda, RunnablePassthrough, RunnableParallel
 
 load_dotenv()
 
@@ -14,7 +23,8 @@ prompt = PromptTemplate(
     input_variables=['topic']
 )
 
-model = ChatOpenAI()
+model = ChatOllama(model="llama3.2", temperature=0.2)
+#model = ChatOpenAI()
 
 parser = StrOutputParser()
 
