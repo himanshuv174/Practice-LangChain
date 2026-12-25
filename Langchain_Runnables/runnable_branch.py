@@ -25,6 +25,7 @@ prompt2 = PromptTemplate(
 )
 
 model = ChatOllama(model="llama3.2", temperature=0.2)
+
 #model = ChatOpenAI()
 
 parser = StrOutputParser()
