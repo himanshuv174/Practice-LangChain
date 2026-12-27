@@ -1,3 +1,7 @@
+# This code uses `TextLoader` to read a poem from a local file (`cricket.txt`) and 
+# prints details about the loaded document (its type, length, text content, and metadata). 
+# It then passes the poem's content into a LangChain pipeline with a local Llama 3.2 model (via Ollama) to generate and print a summary.
+
 from langchain_community.document_loaders import TextLoader
 #from langchain_openai import ChatOpenAI
 from langchain_ollama import ChatOllama

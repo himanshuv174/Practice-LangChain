@@ -1,3 +1,8 @@
+# This code uses `WebBaseLoader` to scrape the text content from a Flipkart product URL 
+# and feeds it into a LangChain pipeline with a local Llama 3.2 model (via Ollama). 
+# It prompts the model to identify what product the scraped webpage is about, 
+# parses the response as a plain string, and prints the answer.
+
 from langchain_community.document_loaders import WebBaseLoader
 #from langchain_openai import ChatOpenAI
 from langchain_ollama import ChatOllama
