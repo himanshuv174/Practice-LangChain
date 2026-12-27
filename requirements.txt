@@ -41,3 +41,9 @@ langchain-community
 
 #PyPDF
 pypdf
+
+#Langchain Text Splitter
+langchain-text-splitter
+
+# For Langchain Sementic Embeddings
+langchain-experimental
