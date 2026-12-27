@@ -35,3 +35,9 @@ pydantic[email]
 
 #For Graphical Reprsentation
 grandalf
+
+#Langchain Community
+langchain-community
+
+#PyPDF
+pypdf
